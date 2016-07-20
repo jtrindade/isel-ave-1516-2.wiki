@@ -1,0 +1,16 @@
+| Dia  | Horário  | Grupo |
+| ---- | ------------- | ------------- |
+| 20 Jul | 19:00 - 19:30 | Grupo __ |
+| 20 Jul | 19:30 - 20:00 | Grupo __ |
+| 20 Jul | 20:00 - 20:30 | Grupo __ |
+| 20 Jul | 20:30 - 21:00 | Grupo __ |
+| 20 Jul | 21:00 - 21:30 | Grupo __ |
+| 20 Jul | 21:30 - 22:00 | Grupo __ |
+| 26 Jul | 19:00 - 19:30 | Grupo __ |
+| 26 Jul | 19:30 - 20:00 | Grupo __ |
+| 26 Jul | 20:00 - 20:30 | Grupo __ |
+| 26 Jul | 20:30 - 21:00 | Grupo __ |
+| 26 Jul | 21:00 - 21:30 | Grupo __ |
+| 26 Jul | 21:30 - 22:00 | Grupo __ |
+
+(alunos isolados reservam 30min; grupos reservam 1h)
