@@ -13,7 +13,7 @@
 | 26 Jul | 20:30 - 21:00 | Grupo 5 (alunos 38652 e 40494) |
 | 26 Jul | 21:00 - 21:30 | Grupo 12 (alunos 40911 38863 41518) |
 | 26 Jul | 21:30 - 22:00 | Grupo 12 (alunos 40911 38863 41518) |
-| 26 Jul | 22:00 - 22:30 | Grupo 13  ( aluno 38210)|
-| 26 Jul | 22:30 - 23:00 | Grupo __ |
+| 26 Jul | 22:00 - 22:30 | Grupo 13 (aluno 38210) |
+| 26 Jul | 22:30 - 23:00 | Grupo 11 (aluno 39615) |
 
 (alunos isolados reservam 30min; grupos reservam 1h)
